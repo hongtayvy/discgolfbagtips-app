@@ -36,6 +36,7 @@ import { ProfileBar } from './components/ProfileBar';
 import { AuthBar } from './components/AuthBar';
 import { ThemeToggle } from './components/ThemeToggle';
 import { PrimaryLogo } from './components/Logo';
+import { MaintenanceNotice } from './components/MaintenanceNotice';
 
 const DEFAULT_PROFILE: PlayerProfile = {
   skillLevel: 'INTERMEDIATE',
@@ -425,6 +426,8 @@ export default function App() {
           <AuthBar onChange={() => setAuthEpoch((n) => n + 1)} />
         </div>
       </header>
+
+      <MaintenanceNotice />
 
       <main className="app__main">
         <Section
